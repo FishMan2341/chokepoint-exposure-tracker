@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Raw data caches
+data/raw/
+data/cache/
+.cache/
+
+# Raw stock price files (not redistributed)
+data/prices/
+data/**/*price*.csv
+data/**/*price*.parquet
+
+# OS and editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
