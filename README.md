@@ -1,7 +1,9 @@
 # Chokepoint Exposure Tracker
 
-**Status: in development.** No results are published yet. The [method](docs/methodology.md) was fixed before any
-stock returns were examined.
+**Result: null.** Companies with higher scores tended to do better in the first five trading days of the 2026 Hormuz closure
+(rank correlation 0.55, 40 companies), but not by enough to rule out chance (p = 0.079). Ranking companies by their usual link to
+oil prices did as well. See the [results](docs/results.md). The [method](docs/methodology.md) was fixed before any stock
+returns were examined.
 
 ## What it does
 
@@ -24,7 +26,16 @@ Finance recruiters, small investors and importers.
 
 - [IMF PortWatch](https://portwatch.imf.org/): daily transit calls through maritime chokepoints
 - [SEC EDGAR](https://www.sec.gov/edgar): 10-K filings
-- Daily stock prices: raw price files are not stored in this repository
+- Yahoo Finance: daily stock prices. Raw price files are not stored in this repository
+
+## Run it
+
+```
+pip install -e ".[dev]"
+python -m chokepoint.build      # transits, filings and scores
+python -m chokepoint.returns    # the returns test
+pytest
+```
 
 ## Layout
 

@@ -1,0 +1,481 @@
+group_type,group,n_companies,day,mean_car_from_day_m20,mean_car_from_day_0
+direction,mixed,14,-20,0.0029,-0.1254
+direction,mixed,14,-19,-0.0002,-0.1285
+direction,mixed,14,-18,0.0397,-0.0886
+direction,mixed,14,-17,0.071,-0.0573
+direction,mixed,14,-16,0.0527,-0.0756
+direction,mixed,14,-15,0.0645,-0.0638
+direction,mixed,14,-14,0.0685,-0.0599
+direction,mixed,14,-13,0.0762,-0.0521
+direction,mixed,14,-12,0.105,-0.0233
+direction,mixed,14,-11,0.0903,-0.038
+direction,mixed,14,-10,0.096,-0.0323
+direction,mixed,14,-9,0.0831,-0.0452
+direction,mixed,14,-8,0.0984,-0.0299
+direction,mixed,14,-7,0.117,-0.0113
+direction,mixed,14,-6,0.1068,-0.0215
+direction,mixed,14,-5,0.1248,-0.0036
+direction,mixed,14,-4,0.1258,-0.0026
+direction,mixed,14,-3,0.103,-0.0253
+direction,mixed,14,-2,0.1039,-0.0244
+direction,mixed,14,-1,0.1283,0.0
+direction,mixed,14,0,0.1348,0.0065
+direction,mixed,14,1,0.1389,0.0105
+direction,mixed,14,2,0.1311,0.0028
+direction,mixed,14,3,0.1407,0.0124
+direction,mixed,14,4,0.1469,0.0186
+direction,mixed,14,5,0.1453,0.017
+direction,mixed,14,6,0.1389,0.0106
+direction,mixed,14,7,0.1554,0.0271
+direction,mixed,14,8,0.183,0.0547
+direction,mixed,14,9,0.1713,0.043
+direction,helped,9,-20,0.0036,-0.1012
+direction,helped,9,-19,-0.0182,-0.1231
+direction,helped,9,-18,0.0154,-0.0895
+direction,helped,9,-17,0.0256,-0.0793
+direction,helped,9,-16,0.0246,-0.0803
+direction,helped,9,-15,0.0297,-0.0752
+direction,helped,9,-14,0.036,-0.0689
+direction,helped,9,-13,0.0439,-0.061
+direction,helped,9,-12,0.056,-0.0489
+direction,helped,9,-11,0.0521,-0.0527
+direction,helped,9,-10,0.0745,-0.0304
+direction,helped,9,-9,0.0622,-0.0426
+direction,helped,9,-8,0.0805,-0.0244
+direction,helped,9,-7,0.0968,-0.008
+direction,helped,9,-6,0.0895,-0.0154
+direction,helped,9,-5,0.0868,-0.0181
+direction,helped,9,-4,0.0773,-0.0276
+direction,helped,9,-3,0.0634,-0.0414
+direction,helped,9,-2,0.0846,-0.0202
+direction,helped,9,-1,0.1049,0.0
+direction,helped,9,0,0.1505,0.0456
+direction,helped,9,1,0.1522,0.0473
+direction,helped,9,2,0.1409,0.036
+direction,helped,9,3,0.1582,0.0533
+direction,helped,9,4,0.1767,0.0718
+direction,helped,9,5,0.1534,0.0485
+direction,helped,9,6,0.1428,0.0379
+direction,helped,9,7,0.1685,0.0636
+direction,helped,9,8,0.1859,0.081
+direction,helped,9,9,0.1898,0.085
+direction,unclear,3,-20,-0.0055,-0.0363
+direction,unclear,3,-19,-0.0109,-0.0418
+direction,unclear,3,-18,-0.0089,-0.0397
+direction,unclear,3,-17,-0.0091,-0.04
+direction,unclear,3,-16,-0.0238,-0.0546
+direction,unclear,3,-15,-0.0106,-0.0414
+direction,unclear,3,-14,-0.0233,-0.0542
+direction,unclear,3,-13,-0.0219,-0.0527
+direction,unclear,3,-12,-0.0062,-0.037
+direction,unclear,3,-11,0.0132,-0.0176
+direction,unclear,3,-10,0.0374,0.0066
+direction,unclear,3,-9,0.0328,0.002
+direction,unclear,3,-8,0.0288,-0.002
+direction,unclear,3,-7,0.0353,0.0045
+direction,unclear,3,-6,0.0332,0.0023
+direction,unclear,3,-5,0.0233,-0.0075
+direction,unclear,3,-4,0.0044,-0.0265
+direction,unclear,3,-3,0.0191,-0.0117
+direction,unclear,3,-2,0.019,-0.0118
+direction,unclear,3,-1,0.0308,0.0
+direction,unclear,3,0,0.0066,-0.0242
+direction,unclear,3,1,-0.0108,-0.0416
+direction,unclear,3,2,0.0015,-0.0293
+direction,unclear,3,3,-0.0086,-0.0394
+direction,unclear,3,4,-0.005,-0.0358
+direction,unclear,3,5,-0.0151,-0.0459
+direction,unclear,3,6,-0.0164,-0.0472
+direction,unclear,3,7,-0.0022,-0.0331
+direction,unclear,3,8,-0.0059,-0.0367
+direction,unclear,3,9,0.0094,-0.0214
+direction,hurt,14,-20,-0.0036,-0.0838
+direction,hurt,14,-19,0.0098,-0.0703
+direction,hurt,14,-18,0.0291,-0.0511
+direction,hurt,14,-17,0.0524,-0.0278
+direction,hurt,14,-16,0.0551,-0.025
+direction,hurt,14,-15,0.0635,-0.0167
+direction,hurt,14,-14,0.0591,-0.021
+direction,hurt,14,-13,0.0665,-0.0137
+direction,hurt,14,-12,0.0628,-0.0174
+direction,hurt,14,-11,0.0549,-0.0253
+direction,hurt,14,-10,0.0719,-0.0083
+direction,hurt,14,-9,0.0836,0.0034
+direction,hurt,14,-8,0.0899,0.0097
+direction,hurt,14,-7,0.0802,0.0
+direction,hurt,14,-6,0.0878,0.0077
+direction,hurt,14,-5,0.0714,-0.0088
+direction,hurt,14,-4,0.0781,-0.002
+direction,hurt,14,-3,0.0702,-0.0099
+direction,hurt,14,-2,0.0924,0.0123
+direction,hurt,14,-1,0.0802,0.0
+direction,hurt,14,0,0.0714,-0.0087
+direction,hurt,14,1,0.0729,-0.0073
+direction,hurt,14,2,0.0575,-0.0227
+direction,hurt,14,3,0.0334,-0.0467
+direction,hurt,14,4,0.0211,-0.0591
+direction,hurt,14,5,0.0111,-0.0691
+direction,hurt,14,6,0.0013,-0.0789
+direction,hurt,14,7,-0.0033,-0.0835
+direction,hurt,14,8,-0.0073,-0.0875
+direction,hurt,14,9,-0.0008,-0.081
+industry,Integrated oil and refining,3,-20,0.0141,-0.0795
+industry,Integrated oil and refining,3,-19,-0.0056,-0.0991
+industry,Integrated oil and refining,3,-18,0.0349,-0.0587
+industry,Integrated oil and refining,3,-17,0.0681,-0.0254
+industry,Integrated oil and refining,3,-16,0.0698,-0.0237
+industry,Integrated oil and refining,3,-15,0.0718,-0.0217
+industry,Integrated oil and refining,3,-14,0.0752,-0.0183
+industry,Integrated oil and refining,3,-13,0.0768,-0.0168
+industry,Integrated oil and refining,3,-12,0.1008,0.0073
+industry,Integrated oil and refining,3,-11,0.0856,-0.0079
+industry,Integrated oil and refining,3,-10,0.0914,-0.0021
+industry,Integrated oil and refining,3,-9,0.0788,-0.0147
+industry,Integrated oil and refining,3,-8,0.0894,-0.0041
+industry,Integrated oil and refining,3,-7,0.0893,-0.0042
+industry,Integrated oil and refining,3,-6,0.0744,-0.0191
+industry,Integrated oil and refining,3,-5,0.0925,-0.001
+industry,Integrated oil and refining,3,-4,0.083,-0.0105
+industry,Integrated oil and refining,3,-3,0.0685,-0.0251
+industry,Integrated oil and refining,3,-2,0.0724,-0.0211
+industry,Integrated oil and refining,3,-1,0.0935,0.0
+industry,Integrated oil and refining,3,0,0.1143,0.0207
+industry,Integrated oil and refining,3,1,0.1133,0.0198
+industry,Integrated oil and refining,3,2,0.1087,0.0151
+industry,Integrated oil and refining,3,3,0.1252,0.0317
+industry,Integrated oil and refining,3,4,0.1351,0.0416
+industry,Integrated oil and refining,3,5,0.1196,0.0261
+industry,Integrated oil and refining,3,6,0.1089,0.0153
+industry,Integrated oil and refining,3,7,0.1415,0.048
+industry,Integrated oil and refining,3,8,0.1753,0.0818
+industry,Integrated oil and refining,3,9,0.1822,0.0886
+industry,Oil and gas producers,3,-20,0.0058,-0.1369
+industry,Oil and gas producers,3,-19,-0.022,-0.1647
+industry,Oil and gas producers,3,-18,0.0125,-0.1301
+industry,Oil and gas producers,3,-17,0.0599,-0.0828
+industry,Oil and gas producers,3,-16,0.0537,-0.0889
+industry,Oil and gas producers,3,-15,0.0523,-0.0904
+industry,Oil and gas producers,3,-14,0.0484,-0.0942
+industry,Oil and gas producers,3,-13,0.0455,-0.0972
+industry,Oil and gas producers,3,-12,0.0809,-0.0617
+industry,Oil and gas producers,3,-11,0.0764,-0.0662
+industry,Oil and gas producers,3,-10,0.094,-0.0487
+industry,Oil and gas producers,3,-9,0.0846,-0.058
+industry,Oil and gas producers,3,-8,0.0986,-0.0441
+industry,Oil and gas producers,3,-7,0.1391,-0.0035
+industry,Oil and gas producers,3,-6,0.1302,-0.0125
+industry,Oil and gas producers,3,-5,0.1375,-0.0052
+industry,Oil and gas producers,3,-4,0.1284,-0.0143
+industry,Oil and gas producers,3,-3,0.1056,-0.0371
+industry,Oil and gas producers,3,-2,0.1116,-0.0311
+industry,Oil and gas producers,3,-1,0.1427,0.0
+industry,Oil and gas producers,3,0,0.1729,0.0302
+industry,Oil and gas producers,3,1,0.1705,0.0278
+industry,Oil and gas producers,3,2,0.1591,0.0164
+industry,Oil and gas producers,3,3,0.1793,0.0366
+industry,Oil and gas producers,3,4,0.1998,0.0572
+industry,Oil and gas producers,3,5,0.1998,0.0571
+industry,Oil and gas producers,3,6,0.1741,0.0314
+industry,Oil and gas producers,3,7,0.2161,0.0734
+industry,Oil and gas producers,3,8,0.2565,0.1139
+industry,Oil and gas producers,3,9,0.2634,0.1208
+industry,Oilfield services,3,-20,-0.0001,-0.1034
+industry,Oilfield services,3,-19,-0.0131,-0.1164
+industry,Oilfield services,3,-18,0.0282,-0.0751
+industry,Oilfield services,3,-17,0.0556,-0.0477
+industry,Oilfield services,3,-16,0.0431,-0.0602
+industry,Oilfield services,3,-15,0.0482,-0.0552
+industry,Oilfield services,3,-14,0.0438,-0.0595
+industry,Oilfield services,3,-13,0.0345,-0.0689
+industry,Oilfield services,3,-12,0.0663,-0.037
+industry,Oilfield services,3,-11,0.0721,-0.0312
+industry,Oilfield services,3,-10,0.065,-0.0383
+industry,Oilfield services,3,-9,0.0505,-0.0528
+industry,Oilfield services,3,-8,0.0757,-0.0276
+industry,Oilfield services,3,-7,0.0894,-0.0139
+industry,Oilfield services,3,-6,0.0716,-0.0317
+industry,Oilfield services,3,-5,0.095,-0.0083
+industry,Oilfield services,3,-4,0.1007,-0.0027
+industry,Oilfield services,3,-3,0.0846,-0.0187
+industry,Oilfield services,3,-2,0.0944,-0.0089
+industry,Oilfield services,3,-1,0.1033,0.0
+industry,Oilfield services,3,0,0.0993,-0.004
+industry,Oilfield services,3,1,0.0736,-0.0297
+industry,Oilfield services,3,2,0.045,-0.0583
+industry,Oilfield services,3,3,0.0414,-0.0619
+industry,Oilfield services,3,4,0.05,-0.0534
+industry,Oilfield services,3,5,0.0487,-0.0546
+industry,Oilfield services,3,6,0.0592,-0.0442
+industry,Oilfield services,3,7,0.0642,-0.0392
+industry,Oilfield services,3,8,0.0294,-0.0739
+industry,Oilfield services,3,9,0.0162,-0.0871
+industry,Gas pipelines,3,-20,0.0003,-0.0805
+industry,Gas pipelines,3,-19,-0.0211,-0.1019
+industry,Gas pipelines,3,-18,0.0189,-0.0619
+industry,Gas pipelines,3,-17,0.0365,-0.0443
+industry,Gas pipelines,3,-16,0.0419,-0.0389
+industry,Gas pipelines,3,-15,0.0347,-0.046
+industry,Gas pipelines,3,-14,0.0416,-0.0391
+industry,Gas pipelines,3,-13,0.0468,-0.034
+industry,Gas pipelines,3,-12,0.0576,-0.0232
+industry,Gas pipelines,3,-11,0.0685,-0.0123
+industry,Gas pipelines,3,-10,0.1004,0.0196
+industry,Gas pipelines,3,-9,0.0913,0.0105
+industry,Gas pipelines,3,-8,0.0916,0.0108
+industry,Gas pipelines,3,-7,0.0958,0.015
+industry,Gas pipelines,3,-6,0.096,0.0152
+industry,Gas pipelines,3,-5,0.1011,0.0203
+industry,Gas pipelines,3,-4,0.0786,-0.0022
+industry,Gas pipelines,3,-3,0.0637,-0.0171
+industry,Gas pipelines,3,-2,0.0776,-0.0032
+industry,Gas pipelines,3,-1,0.0808,0.0
+industry,Gas pipelines,3,0,0.106,0.0252
+industry,Gas pipelines,3,1,0.1078,0.0271
+industry,Gas pipelines,3,2,0.0998,0.019
+industry,Gas pipelines,3,3,0.1071,0.0263
+industry,Gas pipelines,3,4,0.1258,0.045
+industry,Gas pipelines,3,5,0.1096,0.0288
+industry,Gas pipelines,3,6,0.0978,0.0171
+industry,Gas pipelines,3,7,0.1161,0.0353
+industry,Gas pipelines,3,8,0.1153,0.0345
+industry,Gas pipelines,3,9,0.1286,0.0479
+industry,LNG export and gas distribution,3,-20,0.006,-0.0997
+industry,LNG export and gas distribution,3,-19,-0.0296,-0.1354
+industry,LNG export and gas distribution,3,-18,0.0049,-0.1009
+industry,LNG export and gas distribution,3,-17,0.0248,-0.081
+industry,LNG export and gas distribution,3,-16,0.0202,-0.0856
+industry,LNG export and gas distribution,3,-15,0.03,-0.0758
+industry,LNG export and gas distribution,3,-14,0.0398,-0.066
+industry,LNG export and gas distribution,3,-13,0.0511,-0.0546
+industry,LNG export and gas distribution,3,-12,0.0452,-0.0606
+industry,LNG export and gas distribution,3,-11,0.0427,-0.0631
+industry,LNG export and gas distribution,3,-10,0.0531,-0.0526
+industry,LNG export and gas distribution,3,-9,0.0306,-0.0752
+industry,LNG export and gas distribution,3,-8,0.0598,-0.0459
+industry,LNG export and gas distribution,3,-7,0.0799,-0.0259
+industry,LNG export and gas distribution,3,-6,0.0718,-0.034
+industry,LNG export and gas distribution,3,-5,0.0708,-0.035
+industry,LNG export and gas distribution,3,-4,0.0594,-0.0464
+industry,LNG export and gas distribution,3,-3,0.0511,-0.0547
+industry,LNG export and gas distribution,3,-2,0.083,-0.0228
+industry,LNG export and gas distribution,3,-1,0.1058,0.0
+industry,LNG export and gas distribution,3,0,0.1832,0.0775
+industry,LNG export and gas distribution,3,1,0.188,0.0822
+industry,LNG export and gas distribution,3,2,0.1792,0.0735
+industry,LNG export and gas distribution,3,3,0.2163,0.1106
+industry,LNG export and gas distribution,3,4,0.2404,0.1346
+industry,LNG export and gas distribution,3,5,0.2024,0.0966
+industry,LNG export and gas distribution,3,6,0.1913,0.0855
+industry,LNG export and gas distribution,3,7,0.2317,0.126
+industry,LNG export and gas distribution,3,8,0.2628,0.157
+industry,LNG export and gas distribution,3,9,0.278,0.1722
+industry,Freight shipping,7,-20,-0.003,-0.1368
+industry,Freight shipping,7,-19,0.0166,-0.1172
+industry,Freight shipping,7,-18,0.032,-0.1019
+industry,Freight shipping,7,-17,0.0208,-0.113
+industry,Freight shipping,7,-16,0.0071,-0.1267
+industry,Freight shipping,7,-15,0.0291,-0.1048
+industry,Freight shipping,7,-14,0.0268,-0.107
+industry,Freight shipping,7,-13,0.0327,-0.1011
+industry,Freight shipping,7,-12,0.0578,-0.076
+industry,Freight shipping,7,-11,0.0388,-0.095
+industry,Freight shipping,7,-10,0.0626,-0.0712
+industry,Freight shipping,7,-9,0.0681,-0.0657
+industry,Freight shipping,7,-8,0.0849,-0.0489
+industry,Freight shipping,7,-7,0.101,-0.0328
+industry,Freight shipping,7,-6,0.1078,-0.026
+industry,Freight shipping,7,-5,0.1178,-0.016
+industry,Freight shipping,7,-4,0.1257,-0.0082
+industry,Freight shipping,7,-3,0.1151,-0.0188
+industry,Freight shipping,7,-2,0.1132,-0.0206
+industry,Freight shipping,7,-1,0.1338,0.0
+industry,Freight shipping,7,0,0.142,0.0081
+industry,Freight shipping,7,1,0.157,0.0231
+industry,Freight shipping,7,2,0.1433,0.0094
+industry,Freight shipping,7,3,0.1129,-0.0209
+industry,Freight shipping,7,4,0.0952,-0.0386
+industry,Freight shipping,7,5,0.0898,-0.0441
+industry,Freight shipping,7,6,0.0939,-0.04
+industry,Freight shipping,7,7,0.0644,-0.0694
+industry,Freight shipping,7,8,0.046,-0.0878
+industry,Freight shipping,7,9,0.0399,-0.0939
+industry,Chemicals and plastics,3,-20,0.0048,-0.1744
+industry,Chemicals and plastics,3,-19,0.0275,-0.1517
+industry,Chemicals and plastics,3,-18,0.0809,-0.0983
+industry,Chemicals and plastics,3,-17,0.1386,-0.0407
+industry,Chemicals and plastics,3,-16,0.1073,-0.0719
+industry,Chemicals and plastics,3,-15,0.0991,-0.0801
+industry,Chemicals and plastics,3,-14,0.1066,-0.0727
+industry,Chemicals and plastics,3,-13,0.143,-0.0362
+industry,Chemicals and plastics,3,-12,0.1643,-0.0149
+industry,Chemicals and plastics,3,-11,0.1644,-0.0148
+industry,Chemicals and plastics,3,-10,0.1682,-0.011
+industry,Chemicals and plastics,3,-9,0.1483,-0.0309
+industry,Chemicals and plastics,3,-8,0.1479,-0.0314
+industry,Chemicals and plastics,3,-7,0.1498,-0.0294
+industry,Chemicals and plastics,3,-6,0.1463,-0.0329
+industry,Chemicals and plastics,3,-5,0.1581,-0.0212
+industry,Chemicals and plastics,3,-4,0.1732,-0.006
+industry,Chemicals and plastics,3,-3,0.1479,-0.0313
+industry,Chemicals and plastics,3,-2,0.1453,-0.0339
+industry,Chemicals and plastics,3,-1,0.1792,0.0
+industry,Chemicals and plastics,3,0,0.1856,0.0064
+industry,Chemicals and plastics,3,1,0.1955,0.0163
+industry,Chemicals and plastics,3,2,0.226,0.0468
+industry,Chemicals and plastics,3,3,0.2632,0.084
+industry,Chemicals and plastics,3,4,0.2779,0.0986
+industry,Chemicals and plastics,3,5,0.2775,0.0983
+industry,Chemicals and plastics,3,6,0.2668,0.0876
+industry,Chemicals and plastics,3,7,0.287,0.1078
+industry,Chemicals and plastics,3,8,0.3775,0.1982
+industry,Chemicals and plastics,3,9,0.3701,0.1909
+industry,Fertilizer and crop inputs,3,-20,-0.0138,-0.0617
+industry,Fertilizer and crop inputs,3,-19,-0.0423,-0.0902
+industry,Fertilizer and crop inputs,3,-18,-0.0072,-0.0551
+industry,Fertilizer and crop inputs,3,-17,0.0148,-0.0331
+industry,Fertilizer and crop inputs,3,-16,0.0004,-0.0475
+industry,Fertilizer and crop inputs,3,-15,0.0085,-0.0394
+industry,Fertilizer and crop inputs,3,-14,0.0257,-0.0222
+industry,Fertilizer and crop inputs,3,-13,0.0402,-0.0077
+industry,Fertilizer and crop inputs,3,-12,0.0542,0.0063
+industry,Fertilizer and crop inputs,3,-11,0.0379,-0.01
+industry,Fertilizer and crop inputs,3,-10,0.047,-0.0009
+industry,Fertilizer and crop inputs,3,-9,0.0435,-0.0044
+industry,Fertilizer and crop inputs,3,-8,0.0509,0.003
+industry,Fertilizer and crop inputs,3,-7,0.0728,0.0249
+industry,Fertilizer and crop inputs,3,-6,0.0556,0.0077
+industry,Fertilizer and crop inputs,3,-5,0.0442,-0.0037
+industry,Fertilizer and crop inputs,3,-4,0.0451,-0.0028
+industry,Fertilizer and crop inputs,3,-3,0.0176,-0.0303
+industry,Fertilizer and crop inputs,3,-2,0.0273,-0.0206
+industry,Fertilizer and crop inputs,3,-1,0.0479,0.0
+industry,Fertilizer and crop inputs,3,0,0.0603,0.0124
+industry,Fertilizer and crop inputs,3,1,0.0592,0.0113
+industry,Fertilizer and crop inputs,3,2,0.0367,-0.0113
+industry,Fertilizer and crop inputs,3,3,0.0494,0.0014
+industry,Fertilizer and crop inputs,3,4,0.067,0.0191
+industry,Fertilizer and crop inputs,3,5,0.0544,0.0065
+industry,Fertilizer and crop inputs,3,6,0.0426,-0.0053
+industry,Fertilizer and crop inputs,3,7,0.1032,0.0553
+industry,Fertilizer and crop inputs,3,8,0.1657,0.1177
+industry,Fertilizer and crop inputs,3,9,0.1388,0.0909
+industry,Airlines,3,-20,-0.007,-0.0517
+industry,Airlines,3,-19,0.0263,-0.0185
+industry,Airlines,3,-18,0.069,0.0243
+industry,Airlines,3,-17,0.0872,0.0424
+industry,Airlines,3,-16,0.0911,0.0463
+industry,Airlines,3,-15,0.1368,0.092
+industry,Airlines,3,-14,0.1219,0.0771
+industry,Airlines,3,-13,0.1284,0.0836
+industry,Airlines,3,-12,0.0925,0.0477
+industry,Airlines,3,-11,0.0943,0.0495
+industry,Airlines,3,-10,0.0872,0.0424
+industry,Airlines,3,-9,0.1207,0.0759
+industry,Airlines,3,-8,0.1143,0.0695
+industry,Airlines,3,-7,0.0657,0.0209
+industry,Airlines,3,-6,0.0771,0.0323
+industry,Airlines,3,-5,0.0523,0.0075
+industry,Airlines,3,-4,0.073,0.0282
+industry,Airlines,3,-3,0.0629,0.0181
+industry,Airlines,3,-2,0.1071,0.0623
+industry,Airlines,3,-1,0.0448,0.0
+industry,Airlines,3,0,0.0134,-0.0314
+industry,Airlines,3,1,0.0296,-0.0152
+industry,Airlines,3,2,0.0058,-0.039
+industry,Airlines,3,3,-0.0302,-0.075
+industry,Airlines,3,4,-0.045,-0.0898
+industry,Airlines,3,5,-0.0361,-0.0809
+industry,Airlines,3,6,-0.061,-0.1058
+industry,Airlines,3,7,-0.0621,-0.1069
+industry,Airlines,3,8,-0.0681,-0.1129
+industry,Airlines,3,9,-0.059,-0.1037
+industry,"Parcel, trucking and logistics",3,-20,0.0071,-0.0792
+industry,"Parcel, trucking and logistics",3,-19,0.0344,-0.0519
+industry,"Parcel, trucking and logistics",3,-18,0.0658,-0.0206
+industry,"Parcel, trucking and logistics",3,-17,0.0907,0.0044
+industry,"Parcel, trucking and logistics",3,-16,0.0993,0.013
+industry,"Parcel, trucking and logistics",3,-15,0.0945,0.0082
+industry,"Parcel, trucking and logistics",3,-14,0.0866,0.0003
+industry,"Parcel, trucking and logistics",3,-13,0.0873,0.001
+industry,"Parcel, trucking and logistics",3,-12,0.0892,0.0029
+industry,"Parcel, trucking and logistics",3,-11,0.0501,-0.0363
+industry,"Parcel, trucking and logistics",3,-10,0.0731,-0.0132
+industry,"Parcel, trucking and logistics",3,-9,0.0682,-0.0181
+industry,"Parcel, trucking and logistics",3,-8,0.0877,0.0014
+industry,"Parcel, trucking and logistics",3,-7,0.0865,0.0002
+industry,"Parcel, trucking and logistics",3,-6,0.0964,0.0101
+industry,"Parcel, trucking and logistics",3,-5,0.0729,-0.0134
+industry,"Parcel, trucking and logistics",3,-4,0.0697,-0.0166
+industry,"Parcel, trucking and logistics",3,-3,0.0512,-0.0351
+industry,"Parcel, trucking and logistics",3,-2,0.0833,-0.003
+industry,"Parcel, trucking and logistics",3,-1,0.0863,0.0
+industry,"Parcel, trucking and logistics",3,0,0.0845,-0.0018
+industry,"Parcel, trucking and logistics",3,1,0.0946,0.0083
+industry,"Parcel, trucking and logistics",3,2,0.0752,-0.0111
+industry,"Parcel, trucking and logistics",3,3,0.0417,-0.0446
+industry,"Parcel, trucking and logistics",3,4,0.0258,-0.0605
+industry,"Parcel, trucking and logistics",3,5,0.0171,-0.0692
+industry,"Parcel, trucking and logistics",3,6,0.0084,-0.0779
+industry,"Parcel, trucking and logistics",3,7,0.01,-0.0763
+industry,"Parcel, trucking and logistics",3,8,-0.0023,-0.0886
+industry,"Parcel, trucking and logistics",3,9,-0.0067,-0.093
+industry,Apparel and footwear,3,-20,-0.0056,-0.1096
+industry,Apparel and footwear,3,-19,-0.0027,-0.1067
+industry,Apparel and footwear,3,-18,-0.0154,-0.1194
+industry,Apparel and footwear,3,-17,0.0379,-0.0661
+industry,Apparel and footwear,3,-16,0.0267,-0.0773
+industry,Apparel and footwear,3,-15,0.0266,-0.0774
+industry,Apparel and footwear,3,-14,0.0325,-0.0715
+industry,Apparel and footwear,3,-13,0.0615,-0.0425
+industry,Apparel and footwear,3,-12,0.0535,-0.0505
+industry,Apparel and footwear,3,-11,0.0515,-0.0525
+industry,Apparel and footwear,3,-10,0.0793,-0.0247
+industry,Apparel and footwear,3,-9,0.0892,-0.0148
+industry,Apparel and footwear,3,-8,0.1031,-0.0009
+industry,Apparel and footwear,3,-7,0.1098,0.0058
+industry,Apparel and footwear,3,-6,0.1189,0.0149
+industry,Apparel and footwear,3,-5,0.0891,-0.0149
+industry,Apparel and footwear,3,-4,0.0946,-0.0094
+industry,Apparel and footwear,3,-3,0.0886,-0.0154
+industry,Apparel and footwear,3,-2,0.113,0.009
+industry,Apparel and footwear,3,-1,0.104,0.0
+industry,Apparel and footwear,3,0,0.0754,-0.0286
+industry,Apparel and footwear,3,1,0.0639,-0.0401
+industry,Apparel and footwear,3,2,0.0512,-0.0528
+industry,Apparel and footwear,3,3,0.0479,-0.0561
+industry,Apparel and footwear,3,4,0.0433,-0.0607
+industry,Apparel and footwear,3,5,0.0179,-0.0861
+industry,Apparel and footwear,3,6,0.0113,-0.0927
+industry,Apparel and footwear,3,7,-0.0038,-0.1078
+industry,Apparel and footwear,3,8,-0.0049,-0.1089
+industry,Apparel and footwear,3,9,-0.0016,-0.1056
+industry,Control: health insurers,3,-20,-0.0024,-0.0202
+industry,Control: health insurers,3,-19,-0.0111,-0.0289
+industry,Control: health insurers,3,-18,-0.0086,-0.0263
+industry,Control: health insurers,3,-17,-0.019,-0.0367
+industry,Control: health insurers,3,-16,-0.0169,-0.0346
+industry,Control: health insurers,3,-15,0.0055,-0.0123
+industry,Control: health insurers,3,-14,-0.0045,-0.0223
+industry,Control: health insurers,3,-13,-0.0155,-0.0333
+industry,Control: health insurers,3,-12,0.005,-0.0128
+industry,Control: health insurers,3,-11,0.0134,-0.0044
+industry,Control: health insurers,3,-10,0.0394,0.0217
+industry,Control: health insurers,3,-9,0.0324,0.0147
+industry,Control: health insurers,3,-8,0.0319,0.0141
+industry,Control: health insurers,3,-7,0.0323,0.0145
+industry,Control: health insurers,3,-6,0.02,0.0023
+industry,Control: health insurers,3,-5,0.0107,-0.007
+industry,Control: health insurers,3,-4,-0.0112,-0.0289
+industry,Control: health insurers,3,-3,0.0078,-0.01
+industry,Control: health insurers,3,-2,0.0103,-0.0075
+industry,Control: health insurers,3,-1,0.0178,0.0
+industry,Control: health insurers,3,0,-0.0055,-0.0233
+industry,Control: health insurers,3,1,-0.0286,-0.0464
+industry,Control: health insurers,3,2,-0.0165,-0.0343
+industry,Control: health insurers,3,3,-0.0261,-0.0439
+industry,Control: health insurers,3,4,-0.0329,-0.0507
+industry,Control: health insurers,3,5,-0.0456,-0.0634
+industry,Control: health insurers,3,6,-0.0523,-0.0701
+industry,Control: health insurers,3,7,-0.0415,-0.0592
+industry,Control: health insurers,3,8,-0.0428,-0.0606
+industry,Control: health insurers,3,9,-0.0288,-0.0465

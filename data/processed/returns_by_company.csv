@@ -1,0 +1,41 @@
+ticker,company,group,signed_score,magnitude,direction,disclosure,car_0_4,car_0_4_oil_adjusted,car_day0,car_0_9,car_m5_4,car_m20_m1,raw_return_0_4,beta_spy,gamma_uso,reported_earnings
+XOM,EXXON MOBIL CORP,Integrated oil and refining,0,4,mixed,indirect,-0.0019,-0.1444,0.0102,0.0343,0.032,0.0818,-0.0085,0.5235,0.4683,False
+CVX,CHEVRON CORP,Integrated oil and refining,0,4,mixed,indirect,0.0305,-0.0909,0.0148,0.0768,0.0489,0.105,0.017,0.6782,0.3988,False
+PSX,Phillips 66,Integrated oil and refining,0,4,mixed,indirect,0.0964,-0.0435,0.0373,0.1548,0.1013,0.0938,0.0754,1.1182,0.4597,False
+EOG,EOG RESOURCES INC,Oil and gas producers,0,4,mixed,indirect,0.0787,-0.0884,0.0372,0.1126,0.0954,0.1318,0.0591,0.8049,0.549,False
+OXY,OCCIDENTAL PETROLEUM CORP /DE/,Oil and gas producers,0,4,mixed,indirect,0.0441,-0.1696,0.0215,0.1357,0.0769,0.19,0.0209,0.9718,0.702,False
+DVN,DEVON ENERGY CORP/DE,Oil and gas producers,2,2,helped,indirect,0.0488,-0.1877,0.032,0.1141,0.0366,0.1062,0.0218,1.2829,0.7773,False
+SLB,SLB LIMITED/NV,Oilfield services,0,3,mixed,indirect,-0.0666,-0.2181,-0.0022,-0.0944,-0.0519,0.0775,-0.0865,1.1522,0.4978,False
+BKR,Baker Hughes Co,Oilfield services,0,3,mixed,indirect,-0.0656,-0.1884,-0.0077,-0.1462,-0.014,0.1505,-0.0835,1.1505,0.4036,False
+HAL,HALLIBURTON CO,Oilfield services,0,3,mixed,indirect,-0.0279,-0.2442,-0.0021,-0.0208,0.0009,0.082,-0.0496,1.2685,0.7106,False
+ET,Energy Transfer LP,Gas pipelines,1,1,helped,indirect,0.0126,-0.058,0.0138,0.0275,0.0113,0.0533,-0.0053,0.7839,0.2321,False
+EPD,ENTERPRISE PRODUCTS PARTNERS L.P.,Gas pipelines,1,1,helped,indirect,0.0474,0.0033,0.0205,0.0384,0.0435,0.0808,0.0396,0.4239,0.1447,False
+OKE,ONEOK INC /NEW/,Gas pipelines,1,1,helped,indirect,0.0751,-0.0374,0.0414,0.0777,0.0346,0.1082,0.0503,0.8989,0.3696,False
+LNG,"Cheniere Energy, Inc.",LNG export and gas distribution,1,1,helped,indirect,0.097,0.0229,0.0563,0.099,0.1449,0.1267,0.0824,0.6404,0.2434,False
+VG,"Venture Global, Inc.",LNG export and gas distribution,2,2,helped,indirect,0.3149,0.0768,0.1751,0.4057,0.3325,0.0718,0.2879,1.7398,0.7824,True
+ATO,ATMOS ENERGY CORP,LNG export and gas distribution,0,0,unclear,silent,-0.0079,0.0,0.001,0.0119,0.0285,0.1189,-0.0094,0.1673,-0.0261,False
+MATX,"Matson, Inc.",Freight shipping,-1,1,hurt,indirect,-0.055,-0.0197,0.0301,-0.057,-0.058,0.0491,-0.0791,1.2369,-0.1162,False
+KEX,KIRBY CORP,Freight shipping,-2,2,hurt,indirect,0.0034,-0.0162,0.0237,-0.0028,-0.0009,0.0713,-0.0169,1.0342,0.0644,False
+TDW,TIDEWATER INC,Freight shipping,0,2,mixed,indirect,0.0058,-0.1797,0.0039,0.0081,0.0888,0.2436,-0.0205,1.258,0.6097,True
+INSW,"International Seaways, Inc.",Freight shipping,3,3,helped,named,-0.0424,-0.1483,0.0099,-0.1368,0.0627,0.2013,-0.0413,0.6064,0.3478,False
+PANL,Pangaea Logistics Solutions Ltd.,Freight shipping,0,3,mixed,named,-0.0962,-0.1133,-0.0058,-0.2797,-0.0888,0.0871,-0.1059,1.1383,0.0562,False
+GNK,GENCO SHIPPING & TRADING LTD,Freight shipping,2,2,helped,indirect,-0.0662,-0.1418,0.0148,-0.1494,-0.0642,0.1366,-0.0769,0.9313,0.2488,False
+SMHI,SEACOR Marine Holdings Inc.,Freight shipping,0,4,mixed,indirect,-0.0199,-0.1909,-0.0195,-0.0398,-0.0281,0.1479,-0.0457,1.3978,0.5618,False
+DOW,DOW INC.,Chemicals and plastics,0,4,mixed,indirect,0.1215,0.0622,-0.0032,0.2543,0.1587,0.2018,0.083,1.5056,0.195,False
+LYB,LyondellBasell Industries N.V.,Chemicals and plastics,0,4,mixed,indirect,0.2069,0.1306,0.0198,0.3173,0.2397,0.2075,0.1809,1.3027,0.2509,False
+LIN,LINDE PLC,Chemicals and plastics,-2,2,hurt,indirect,-0.0325,-0.0251,0.0026,0.0011,-0.0038,0.1283,-0.0459,0.5962,-0.0242,False
+MOS,MOSAIC CO,Fertilizer and crop inputs,0,3,mixed,indirect,-0.045,-0.1451,-0.0128,0.0891,-0.098,-0.0038,-0.055,0.6826,0.3289,False
+CF,"CF Industries Holdings, Inc.",Fertilizer and crop inputs,2,2,helped,indirect,0.1596,0.0268,0.047,0.2887,0.1828,0.0589,0.1632,0.3776,0.4362,False
+SMG,SCOTTS MIRACLE-GRO CO,Fertilizer and crop inputs,-1,1,hurt,indirect,-0.0574,-0.0634,0.003,-0.1051,-0.0508,0.0886,-0.074,0.9661,0.02,False
+DAL,"DELTA AIR LINES, INC.",Airlines,-2,2,hurt,indirect,-0.0644,0.0023,-0.0226,-0.0358,-0.101,0.0344,-0.1018,1.9284,-0.2192,False
+UAL,"United Airlines Holdings, Inc.",Airlines,-3,3,hurt,indirect,-0.0955,-0.0106,-0.0297,-0.1195,-0.1362,0.0767,-0.1339,2.1391,-0.2788,False
+AAL,American Airlines Group Inc.,Airlines,-3,3,hurt,indirect,-0.1096,-0.013,-0.042,-0.156,-0.1293,0.0233,-0.1446,1.8655,-0.3174,False
+UPS,UNITED PARCEL SERVICE INC,"Parcel, trucking and logistics",-2,2,hurt,indirect,-0.1026,-0.0687,-0.013,-0.1375,-0.101,0.1304,-0.1173,0.8119,-0.1112,False
+FDX,FEDEX CORP,"Parcel, trucking and logistics",-3,3,hurt,indirect,-0.0537,-0.047,-0.0003,-0.0555,-0.0535,0.1997,-0.0721,1.0788,-0.0219,False
+CHRW,"C. H. ROBINSON WORLDWIDE, INC.","Parcel, trucking and logistics",-2,2,hurt,indirect,-0.0253,-0.0267,0.0077,-0.0858,-0.0572,-0.0711,-0.027,0.6903,0.0046,False
+NKE,"NIKE, Inc.",Apparel and footwear,-2,2,hurt,indirect,-0.0507,-0.0454,-0.0115,-0.0813,-0.0874,0.0393,-0.0771,1.0844,-0.0173,False
+LULU,lululemon athletica inc.,Apparel and footwear,-2,2,hurt,indirect,-0.041,-0.0042,-0.0456,-0.0792,-0.0266,0.1651,-0.0812,1.2011,-0.1212,False
+LEVI,LEVI STRAUSS & CO,Apparel and footwear,-1,1,hurt,indirect,-0.0904,-0.1185,-0.0287,-0.1564,-0.1128,0.1077,-0.1155,1.4922,0.0923,False
+UNH,UNITEDHEALTH GROUP INC,Control: health insurers,0,0,unclear,silent,-0.0098,0.0699,0.0071,-0.0049,0.0125,0.043,-0.0232,0.2566,-0.262,False
+CI,Cigna Group,Control: health insurers,-1,1,hurt,indirect,-0.0525,-0.0183,0.0038,-0.0634,-0.0159,0.0797,-0.0576,0.1958,-0.1124,False
+ELV,"Elevance Health, Inc.",Control: health insurers,0,0,unclear,silent,-0.0897,-0.0163,-0.0808,-0.0713,-0.1555,-0.0694,-0.0949,0.1881,-0.2414,False

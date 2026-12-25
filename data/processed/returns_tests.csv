@@ -1,0 +1,29 @@
+section,test,description,first_day,last_day,n_companies,correlation,p_value,sided,n_windows,n_windows_as_extreme
+main,main,"Signed score and CAR, days 0 to +4",0,4,40,0.549,0.0793,two,226,17
+key check,within_industry,Within industry: differences from the group average,0,4,40,0.3256,0.2335,two,226,52
+key check,beyond_oil,Beyond oil: abnormal returns also adjusted for USO,0,4,40,-0.1232,0.6608,two,226,149
+other,window_day0,Day 0 only,0,0,40,0.5881,0.0563,two,230,12
+other,window_0_9,Days 0 to +9,0,9,40,0.4597,0.1937,two,221,42
+other,window_m5_4,Days -5 to +4,-5,4,40,0.6168,0.045,two,221,9
+other,early_reaction,"Early reaction, days -20 to -1",-20,-1,40,0.1861,0.5849,two,211,123
+other,net_score,Net score instead of signed score,0,4,40,0.338,0.2863,two,226,64
+other,second_coder,Second coder's signed scores,0,4,40,0.377,0.2203,two,226,49
+other,before_review,Scores before the pre-test review (Linde -3),0,4,40,0.5426,0.0793,two,226,17
+other,domestic_gas,"Domestic gas counted (CF Industries 0, Atmos Energy -1)",0,4,40,0.5095,0.1322,two,226,29
+other,drop_silent,Without the silent companies,0,4,37,0.5583,0.1145,two,226,25
+other,drop_zero,Without companies whose signed score is 0,0,4,23,0.5661,0.1938,two,226,43
+other,drop_group,Without Integrated oil and refining,0,4,37,0.541,0.0881,two,226,19
+other,drop_group,Without Oil and gas producers,0,4,37,0.5277,0.0925,two,226,20
+other,drop_group,Without Oilfield services,0,4,37,0.5872,0.0661,two,226,14
+other,drop_group,Without Gas pipelines,0,4,37,0.5058,0.1322,two,226,29
+other,drop_group,Without LNG export and gas distribution,0,4,37,0.496,0.141,two,226,31
+other,drop_group,Without Freight shipping,0,4,33,0.7277,0.022,two,226,4
+other,drop_group,Without Chemicals and plastics,0,4,37,0.5722,0.0705,two,226,15
+other,drop_group,Without Fertilizer and crop inputs,0,4,37,0.526,0.0969,two,226,21
+other,drop_group,Without Airlines,0,4,37,0.4704,0.0969,two,226,21
+other,drop_group,"Without Parcel, trucking and logistics",0,4,37,0.528,0.1057,two,226,23
+other,drop_group,Without Apparel and footwear,0,4,37,0.5365,0.0705,two,226,15
+other,drop_group,Without Control: health insurers,0,4,37,0.5582,0.0881,two,226,19
+other,oil_rival,Oil sensitivity (gamma) instead of the score,0,4,40,0.5647,0.1982,two,226,44
+other,magnitude,Magnitude and absolute CAR,0,4,40,0.1109,0.4626,one,226,104
+other,drop_earnings,"Without companies reporting earnings (VG, TDW)",0,4,38,0.5128,0.0969,two,226,21

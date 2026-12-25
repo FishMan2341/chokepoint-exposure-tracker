@@ -44,6 +44,50 @@ side (sells or buys, price rows only), quote, filing_date, accession, filing_url
 
 **term_hits.csv**: number of sentences matching each search term, per company
 
+## data/processed (written by the returns test)
+
+Rebuild with `python -m chokepoint.returns`. It takes about two minutes the first time and needs the build's score files, which
+must match the git tag `method-freeze`. Day 0 is 2 March 2026. Returns are fractions, so 0.05 means 5%. CAR is the cumulative
+abnormal return defined in the [methodology](methodology.md#abnormal-return). Raw prices stay in `data/prices/`, not committed.
+
+**returns_tests.csv**, one row per test
+
+| Column | Meaning |
+|---|---|
+| section | main, key check or other |
+| test | short name. `drop_group` appears 12 times, once per industry group left out |
+| description | what was tested, in words |
+| first_day, last_day | event window, in trading days from day 0 |
+| n_companies | companies used. For `within_industry` this counts all 40; 31 are in groups whose scores differ and enter the correlation |
+| correlation | Spearman rank correlation in the event window |
+| p_value, sided | share of windows at least as extreme, counting the event itself; two-sided or one-sided |
+| n_windows, n_windows_as_extreme | comparison windows, and how many matched or beat the event |
+
+**returns_by_company.csv**, one row per company
+
+| Column | Meaning |
+|---|---|
+| ticker, company, group, signed_score, magnitude, direction, disclosure | copied from scores.csv |
+| car_0_4 | main CAR, days 0 to +4 |
+| car_0_4_oil_adjusted | the same after also removing the usual response to oil |
+| car_day0, car_0_9, car_m5_4, car_m20_m1 | CAR for day 0, days 0 to +9, -5 to +4 and -20 to -1 |
+| raw_return_0_4 | plain total return over days 0 to +4, for context only |
+| beta_spy | usual move for a 1% move in the S&P 500 fund |
+| gamma_uso | usual move for a 1% move in the oil fund, with the market held fixed |
+| reported_earnings | True if it filed an 8-K with Item 2.02 from 27 February to 6 March 2026 |
+
+**returns_paths.csv**, one row per group per day, days -20 to +9, for the chart
+
+| Column | Meaning |
+|---|---|
+| group_type, group | `direction` (helped, hurt, mixed, unclear) or `industry` |
+| n_companies, day | companies averaged, and trading day |
+| mean_car_from_day_m20 | average abnormal return added up from day -20 |
+| mean_car_from_day_0 | the same line shifted to be 0 at the close of day -1 |
+
+**returns_comparison_windows.csv**, one row per ordinary five-day window: first_day, then the correlation in that window for the
+main test, `within_industry` and `beyond_oil`. Use it to draw the event against ordinary weeks.
+
 ## data/reference (inputs, not overwritten by a normal build)
 
 - **evidence_coding.csv**: the hand coding. Edit this, then rebuild.

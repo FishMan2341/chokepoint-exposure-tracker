@@ -299,3 +299,11 @@ return was calculated from the real prices.
   - Check 8 is 12 separate tests, one per group left out.
   - P-values of the other checks are not adjusted for the number of checks. With 25 of them, one or two could fall below
     0.05 by luck.
+
+**After the returns test was run, 24 December 2026.** The test was run as written. Nothing in the plan, scores or code that
+computes the results changed after the first run, and every planned result is in [results.md](results.md). Two notes:
+
+- Correction to the entry above: ExxonMobil's ticker now shows the name "ExxonMobil Holdings Corporation". SEC still lists
+  the filer that wrote the scored 10-K, and XOM's prices have no gap in the period, so it was kept.
+- Added after seeing the results, and labelled as description there: average returns by direction, the count of companies that
+  moved the predicted way, and the list of misses. None of them is a test.
