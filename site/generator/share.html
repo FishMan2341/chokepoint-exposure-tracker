@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="robots" content="noindex"><title>Share image source</title>
+<link rel="stylesheet" href="../style.css">
+<style>
+body{width:1200px;height:627px;overflow:hidden;position:relative;background:var(--land)}
+h1{position:absolute;left:52px;top:44px;font-size:71px;line-height:1.02;width:1100px;text-wrap:initial}
+.panel{position:absolute;left:0;right:0;top:232px;bottom:0;background:var(--s3);border-top:3px solid var(--ink)}
+.panel::before{content:"";position:absolute;left:0;right:0;top:0;height:13px;border-bottom:2px solid var(--ink);background:repeating-linear-gradient(90deg,var(--ink) 0 50px,#fff 0 100px)}
+.panel p{position:absolute;left:52px;margin:0;font-stretch:88%}
+.a{top:44px;font-size:62px;line-height:1.05;font-weight:700;color:var(--mag);width:500px}
+.b{top:192px;font-size:41px;line-height:1.16;width:500px;font-weight:500}
+.panel svg{position:absolute;right:40px;top:24px;width:600px;height:360px}
+.panel text{font:650 33px var(--sans);font-stretch:88%;fill:var(--ink)}
+</style></head><body>
+<h1>When Hormuz closed, did 10-Ks show who would gain or lose?</h1>
+<div class="panel">
+<p class="a">Not reliably.<br>Null result.</p>
+<p class="b">17 of 226 ordinary weeks (dark dots) were at least as strong. p&nbsp;=&nbsp;0.079</p>
+<svg id="s" viewBox="0 0 600 360"></svg></div>
+<script>
+fetch("../data.json").then((r) => r.json()).then((D) => {
+  const B = 28, c = 600 / B, n = Array.from({ length: B }, () => []), x = (v) => ((v + .7) / 1.4) * 600, ev = x(D.event);
+  D.weeks.forEach((w) => n[Math.min(B - 1, Math.floor((w[2] + .7) / .05 + 1e-9))].push(w[3]));
+  let h = "";
+  n.forEach((k, b) => k.forEach((s, j) => { h += `<circle cx="${(b + .5) * c}" cy="${345 - j * 14.3}" r="6.6" class="${s ? "d-str" : "d-ord"}"/>`; }));
+  h += `<path class="ev-line" style="stroke-width:5" d="M${ev} 62V356"/><path class="d-ev" d="M${ev} 40l15 15-15 15-15-15z"/><text x="600" y="30" text-anchor="end">Closure week</text>`;
+  document.getElementById("s").innerHTML = h;
+  document.documentElement.dataset.ready = 1;
+});
+</script></body></html>

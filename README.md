@@ -47,7 +47,7 @@ pytest
 | `tests/` | Tests |
 | `data/` | Data files |
 | `docs/` | Documentation |
-| `site/` | Website. `python site/build/build.py` rebuilds its pages and data from `data/processed/` |
+| `site/` | Website. `python site/generator/build.py` rebuilds its pages and data from `data/processed/` |
 
 ## License
 

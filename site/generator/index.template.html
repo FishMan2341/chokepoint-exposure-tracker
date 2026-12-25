@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chokepoint Exposure Tracker: did 10-Ks show who Hormuz would hit?</title>
+<meta name="description" content="40 US companies scored from their 10-Ks, then tested against the 2026 closure of the Strait of Hormuz. The result is null: correlation {{R}}, p = {{P}}.">
+<link rel="canonical" href="https://fishman2341.github.io/chokepoint-exposure-tracker/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Chokepoint Exposure Tracker">
+<meta property="og:description" content="40 US companies scored from their 10-Ks, then tested against the 2026 closure of the Strait of Hormuz. The result is null: p = {{P}}.">
+<meta property="og:url" content="https://fishman2341.github.io/chokepoint-exposure-tracker/">
+<meta property="og:image" content="https://fishman2341.github.io/chokepoint-exposure-tracker/share.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="627">
+<meta property="og:image:alt" content="Chart of 226 ordinary weeks. The closure week's correlation, {{R}}, sits near the edge, but {{STRONG}} ordinary weeks were at least as strong. Null result, p = {{P}}.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#f0dfae">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath fill='%23b8dbe9' d='M0 0h16v16H0z'/%3E%3Cpath fill='%23f0dfae' d='M0 0h16v3L9 6 0 4zM0 16l6-7 3 2 7 5z'/%3E%3Cpath fill='%23a8155a' d='M9 7h6v1.5H9z'/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/archivo.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#week">Skip to the result</a>
+
+<header class="hero" id="top">
+  <svg class="map" viewBox="0 0 2774.3 1200" aria-hidden="true" focusable="false">
+    <path class="s3" d="{{SHOAL3}}"/><path class="s2" d="{{SHOAL2}}"/><path class="s1" d="{{SHOAL1}}"/>
+    <path class="land" d="{{LAND}}"/>
+    <path class="cover" d="M0 0H2775V5H0Z"/>
+    <g id="lanes"></g>
+    <g class="places">
+      <text class="sea" x="1000" y="982">Persian Gulf</text>
+      <text class="sea" x="1235" y="662" text-anchor="middle">Strait of Hormuz</text>
+      <text class="sea" x="1262" y="982">Gulf of Oman</text>
+      <text class="country" x="1030" y="735">IRAN</text>
+      <text class="country" x="1160" y="980">U.A.E.</text>
+    </g>
+    <g id="ships"></g>
+  </svg>
+  <div class="wrap">
+    <nav class="top" aria-label="Page">
+      <strong>Chokepoint Exposure Tracker</strong>
+      <span><a href="#week">Result</a> <a href="#companies">Companies</a> <a href="#method">Method</a> <a href="https://github.com/FishMan2341/chokepoint-exposure-tracker">Code</a></span>
+    </nav>
+    <div class="lead">
+      <h1>The Strait of Hormuz closed. Did 10-Ks show who would gain and who would lose?</h1>
+      <div>
+        <p class="answer">Not reliably. The result is null.</p>
+        <p>In early March 2026, traffic fell from about {{FEB}} ships a day to {{MAR}}. Before looking at any stock price, this project scored {{N}} US companies from their latest 10-Ks, the annual reports they file with the SEC. Higher scores did go with better returns that week, but chance can’t be ruled out: p&nbsp;=&nbsp;{{P}}, and the limit set in advance was 0.05.</p>
+      </div>
+    </div>
+  </div>
+  <div class="neatline" aria-hidden="true"><div>{{MERIDIANS}}</div></div>
+</header>
+
+<main>
+<section class="log" aria-labelledby="log-h">
+  <div class="wrap">
+    <h2 id="log-h" class="vh">Ships through the strait, day by day</h2>
+    <div class="readout">
+      <p><b id="ship-n">–</b> <span id="ship-w">ships</span><br><span id="ship-d"></span></p>
+      <button type="button" id="play">Replay</button>
+    </div>
+    <div class="chart" id="transit"></div>
+    <label class="scrub"><span>Drag to any day in 2026</span><input type="range" id="day" min="0" max="1" value="0"></label>
+    <p class="note">One mark on the map is one ship counted that day; where it sits is illustrative. Counts are from IMF PortWatch, to {{LAST}}, and miss ships that switch off their transponders. “Expected” is this project’s own estimate from earlier years.</p>
+    <details><summary>Monthly averages as a table</summary><div class="scroll" id="t-month"></div></details>
+  </div>
+</section>
+
+<section class="week" id="week" aria-labelledby="week-h">
+  <div class="wrap">
+    <h2 id="week-h">A correlation of {{R}} looks convincing. {{STRONG}} ordinary weeks looked as good.</h2>
+    <div class="cols">
+      <p>The correlation says how well the score’s ranking matched the ranking of stock returns: 1 is a perfect match, 0 is no link, −1 is backwards. The closure week, 2 to 6 March, came out at {{R}}.</p>
+      <p>Airlines and oil producers often move in opposite directions, war or no war, so the score can look clever in a week when nothing happened. The same sum was run on {{WINDOWS}} ordinary five-day windows from the year before. {{STRONG}} were at least as strong, {{SAME}} in the same direction and {{OPP}} reversed.</p>
+    </div>
+    <div class="chart" id="weeks"></div>
+    <ul class="key" aria-label="Key">
+      <li><i class="k-ord"></i>Ordinary week</li><li><i class="k-str"></i>Ordinary week, at least as strong</li><li><i class="k-ev"></i>Closure week</li>
+    </ul>
+    <div class="weekread">
+      <p id="week-out" aria-live="polite">Tap a dot, or step through the weeks in date order.</p>
+      <label class="scrub"><span class="vh">Ordinary week, in date order</span><input type="range" id="week-i" min="0" max="225" value="0"></label>
+    </div>
+    <p class="sum">(1 + {{STRONG}}) ÷ (1 + {{WINDOWS}}) = <b>{{P}}</b> <span>That is the p-value: the share of weeks, counting the closure itself, with a link this strong. The windows overlap, so they hold only about 46 separate weeks and the figure is approximate.</span></p>
+
+    <h3>A simple oil measure did as well</h3>
+    <p class="narrow">Ranking the same companies by how their shares usually move with oil gave {{OIL_R}}, with no reading of filings at all. Two further checks, also fixed in advance, failed.</p>
+    <div class="scroll"><table class="tests">
+      <thead><tr><th scope="col">What was ranked against returns</th><th scope="col">Correlation</th><th scope="col">p</th></tr></thead>
+      <tbody>
+        <tr class="on"><th scope="row">The score (main test)</th><td>{{R}}</td><td>{{P}}</td></tr>
+        <tr><th scope="row">Usual sensitivity to oil, instead of the score</th><td>{{OIL_R}}</td><td>{{OIL_P}}</td></tr>
+        <tr><th scope="row">The score, comparing only companies in the same industry</th><td>{{WITHIN_R}}</td><td>{{WITHIN_P}}</td></tr>
+        <tr><th scope="row">The score, after removing each stock’s usual response to oil</th><td>{{BEYOND_R}}</td><td>{{BEYOND_P}}</td></tr>
+      </tbody>
+    </table></div>
+    <p class="narrow"><a href="https://github.com/FishMan2341/chokepoint-exposure-tracker/blob/main/docs/results.md">All the planned checks, including the ones not shown here</a></p>
+  </div>
+</section>
+
+<section class="companies" id="companies" aria-labelledby="co-h">
+  <div class="wrap">
+    <h2 id="co-h">The highest score fell. Two companies scored 0 jumped.</h2>
+    <p class="narrow">Each row is a score, from +3 (should gain) to −3 (should lose). Each dot is a company, placed by its abnormal return: what the stock did from 2 to 6 March beyond what its usual link to the S&amp;P 500 would predict.</p>
+    <div class="chart" id="strip"></div>
+    <ul class="key" aria-label="Key">
+      <li><i class="k-hit"></i>Moved the way the score said</li><li><i class="k-miss"></i>Moved the other way</li><li><i class="k-zero"></i>Scored 0, no direction given</li>
+    </ul>
+    <div class="misses" role="group" aria-labelledby="miss-p">
+      <p id="miss-p"><strong>Where it missed.</strong> International Seaways runs tankers and had the highest score of all. LyondellBasell and Dow make chemicals; the rules gave them 0 because their prices cut both ways. They were the {{RANK_LYB}} and {{RANK_DOW}} performers of the {{N}}.</p>
+      <button type="button" data-t="INSW">International Seaways <span>score {{SCORE_INSW}}, {{CAR_INSW}}</span></button>
+      <button type="button" data-t="LYB">LyondellBasell <span>score {{SCORE_LYB}}, {{CAR_LYB}}</span></button>
+      <button type="button" data-t="DOW">Dow <span>score {{SCORE_DOW}}, {{CAR_DOW}}</span></button>
+      <button type="button" data-t="GNK">Genco Shipping <span>score {{SCORE_GNK}}, {{CAR_GNK}}</span></button>
+    </div>
+    <h3 class="big" id="lookup">Look up any of the {{N}}</h3>
+    <div class="pick"><label for="co">Company</label><select id="co">{{OPTIONS}}</select></div>
+    <article class="record" id="record" aria-live="polite" aria-atomic="false"><noscript>Company records need JavaScript. The same data is in the <a href="https://github.com/FishMan2341/chokepoint-exposure-tracker/tree/main/data/processed">repository</a>.</noscript></article>
+    <p class="note">Only {{NAMED}} of the {{N}} filings name the strait or the Gulf in a way that earned points. For the rest, the score measures disclosed operations in the Gulf region and dependence on oil, gas, chemical, fertilizer or freight prices, not measured dependence on the strait. {{SILENT}} companies disclosed nothing that scored. That means unknown, not safe.</p>
+    <details><summary>All {{N}} companies as a table</summary><div class="scroll" id="t-co"></div></details>
+  </div>
+</section>
+
+<section class="others" aria-labelledby="ot-h">
+  <div class="wrap">
+    <h2 id="ot-h">Other passages: tracked, not tested</h2>
+    <p class="narrow">Ships a day since 2019, as seven-day averages. The project follows these routes and notes which filings name them, but only Hormuz has a tested score. The Red Sea and Panama disruptions built up over weeks or months, with no single start date to test a stock reaction against.</p>
+    <div class="multiples" id="multiples"></div>
+    <p class="note">Shaded: traffic held below 70% of expected for at least 14 days, by this project’s own rule. The percentage is the average level over that spell. “Now” means {{LAST}}. The brief jump in early 2020 appears in PortWatch’s data for all three routes.</p>
+  </div>
+</section>
+
+<section class="method" id="method" aria-labelledby="me-h">
+  <div class="wrap">
+    <h2 id="me-h">How it was done, and what it can’t show</h2>
+    <div class="cols">
+      <div>
+        <h3>The order of work</h3>
+        <ol>
+          <li><strong>Score.</strong> Three questions per filing, each worth 0 to 2: does it name the strait, does the company operate in the Gulf, do its results depend on a price the strait affects? Every point needs an exact quote.</li>
+          <li><strong>Publish.</strong> The method and scores were <a href="https://github.com/FishMan2341/chokepoint-exposure-tracker/tree/method-freeze">fixed in a public commit</a> before any stock return was examined.</li>
+          <li><strong>Test once.</strong> The test was run as written, and every planned result was reported.</li>
+        </ol>
+        <p class="links"><a href="https://github.com/FishMan2341/chokepoint-exposure-tracker/blob/main/docs/methodology.md">Full method</a><a href="https://github.com/FishMan2341/chokepoint-exposure-tracker/blob/main/docs/codebook.md">Scoring rules</a><a href="https://github.com/FishMan2341/chokepoint-exposure-tracker/blob/main/docs/results.md">All results</a><a href="https://github.com/FishMan2341/chokepoint-exposure-tracker">Code and data</a></p>
+      </div>
+      <div>
+        <h3>Limits</h3>
+        <ul>
+          <li><strong>Null doesn’t mean zero.</strong> With {{N}} related companies and one event, only a strong link could be detected.</li>
+          <li><strong>The closure came with a war.</strong> The test can’t separate the two.</li>
+          <li><strong>Hindsight.</strong> The project was designed in December 2026, after the event. AI models coded the filings and may have seen later news.</li>
+          <li><strong>The coding is a judgement.</strong> A second AI coder, working blind from the same rules, produced scores with a weaker link: {{SECOND_R}}.</li>
+          <li><strong>Large US filers only.</strong> Foreign tanker owners such as Frontline file different reports and were left out.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <p><strong>Historical research, not investment advice.</strong></p>
+    <p>Ship counts: UN Global Platform; <a href="https://portwatch.imf.org/">IMF PortWatch</a>. Expected levels and disruption dates are this project’s calculations. PortWatch’s cargo figures, which are in the data files but not on this page, are modelled estimates. Filings: <a href="https://www.sec.gov/edgar">SEC EDGAR</a>; the text was read from Internet Archive copies, linked beside each original. Returns are calculated from Yahoo Finance prices, which are not republished.</p>
+    <p>Coastline: Natural Earth. Not for navigation. Typefaces: Archivo and Source Serif 4, under the SIL Open Font License.</p>
+  </div>
+</footer>
+</body>
+</html>
