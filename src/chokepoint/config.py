@@ -5,7 +5,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 RAW = ROOT / "data" / "raw"              # caches, gitignored
 PRICES = ROOT / "data" / "prices"        # raw share prices, gitignored, never redistributed
-REFERENCE = ROOT / "data" / "reference"  # hand-coded or frozen inputs, committed
+REFERENCE = ROOT / "data" / "reference"  # coded evidence and other frozen inputs, committed
 PROCESSED = ROOT / "data" / "processed"  # outputs of the build, committed
 
 USER_AGENT = "research-script/1.0"

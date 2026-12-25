@@ -90,7 +90,7 @@ main test, `within_industry` and `beyond_oil`. Use it to draw the event against 
 
 ## data/reference (inputs, not overwritten by a normal build)
 
-- **evidence_coding.csv**: the hand coding. Edit this, then rebuild.
-- **second_coder.csv**: the blind second coder's answers. `python -m chokepoint.agreement` prints the comparison.
+- **evidence_coding.csv**: the coded quotes and points, written by an AI model using the [codebook](codebook.md). Edit this, then rebuild.
+- **second_coder.csv**: the answers of the blind second coder, also an AI model. `python -m chokepoint.agreement` prints the comparison.
 - **company_candidates.csv**: from `--rescan-companies`, about 50 minutes. SEC metadata for 2,609 companies, from which the 40 were chosen. The tickers and exchanges
   are today's, so use companies.csv for listings at the time.
