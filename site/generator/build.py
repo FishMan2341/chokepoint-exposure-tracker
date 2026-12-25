@@ -2,7 +2,7 @@
 
     python site/generator/build.py
 
-Every number on the page comes from the CSV files through this script. Edit template.html, not index.html.
+Every number on the page comes from the CSV files through this script. Edit index.template.html, not index.html.
 share.html is the source of share.png (1200x627, screenshot it from a local server).
 coast.json holds the coastline and decorative shore tints, clipped from Natural Earth 1:10m land (public domain).
 """
@@ -114,6 +114,7 @@ def main():
     coast = json.loads((HERE / "coast.json").read_text())
     v = {
         "FEB": round(monthly["2026-02-01"]), "MAR": round(monthly["2026-03-01"]),
+        "SEP": round(monthly["2026-09-01"]),
         "R": num(m.correlation), "P": num(m.p_value), "N": m.n_companies, "WINDOWS": m.n_windows,
         "STRONG": m.n_windows_as_extreme, "SAME": int((windows.main >= m.correlation).sum()),
         "OPP": int((windows.main <= -m.correlation).sum()),

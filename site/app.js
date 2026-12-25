@@ -133,7 +133,7 @@ responsive($("#transit"), (w) => {
   s.append(svg("path", { class: "line", d: "M" + pts.join("L") }));
   const end = H.n.length - 1;
   s.append(svg("text", { class: "halo", x: w - 9, y: Math.min(...H.exp.slice(-120).map(y)) - 8, "text-anchor": "end" }, "Expected from earlier years"));
-  s.append(svg("text", { class: "strong", x: x(end), y: y(28), "text-anchor": "end" }, "Actual ships a day"));
+  s.append(svg("text", { class: "strong", x: x(end), y: y(28), "text-anchor": "end" }, "Ships counted a day"));
   const step = w < 520 ? 3 : 1;
   for (let m = 0; m < 12; m += step) s.append(svg("text", { x: x((Date.UTC(2026, m, 1) - T0) / DAY), y: h - 6 }, fmt(Date.UTC(2026, m, 1), { month: "short" })));
   const c = svg("line", { class: "cursor", y1: top - 14, y2: base });
