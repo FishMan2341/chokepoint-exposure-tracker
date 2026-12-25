@@ -1,0 +1,41 @@
+ticker,company,group,route,footprint,price,price_side,magnitude,direction,signed_score,net_score,disclosure,suez_red_sea_route,panama_route
+XOM,EXXON MOBIL CORP,Integrated oil and refining,0,2,2,both,4,mixed,0,-2,indirect,0,0
+CVX,CHEVRON CORP,Integrated oil and refining,0,2,2,sells,4,mixed,0,0,indirect,0,0
+PSX,Phillips 66,Integrated oil and refining,0,2,2,both,4,mixed,0,-2,indirect,0,0
+EOG,EOG RESOURCES INC,Oil and gas producers,0,2,2,sells,4,mixed,0,0,indirect,0,0
+OXY,OCCIDENTAL PETROLEUM CORP /DE/,Oil and gas producers,0,2,2,sells,4,mixed,0,0,indirect,0,0
+DVN,DEVON ENERGY CORP/DE,Oil and gas producers,0,0,2,sells,2,helped,2,2,indirect,1,0
+SLB,SLB LIMITED/NV,Oilfield services,0,1,2,sells,3,mixed,0,1,indirect,0,0
+BKR,Baker Hughes Co,Oilfield services,0,2,1,sells,3,mixed,0,-1,indirect,0,0
+HAL,HALLIBURTON CO,Oilfield services,0,1,2,sells,3,mixed,0,1,indirect,0,0
+ET,Energy Transfer LP,Gas pipelines,0,0,1,sells,1,helped,1,1,indirect,0,0
+EPD,ENTERPRISE PRODUCTS PARTNERS L.P.,Gas pipelines,0,0,1,sells,1,helped,1,1,indirect,0,0
+OKE,ONEOK INC /NEW/,Gas pipelines,0,0,1,sells,1,helped,1,1,indirect,0,0
+LNG,"Cheniere Energy, Inc.",LNG export and gas distribution,0,0,1,sells,1,helped,1,1,indirect,1,1
+VG,"Venture Global, Inc.",LNG export and gas distribution,0,0,2,sells,2,helped,2,2,indirect,0,0
+ATO,ATMOS ENERGY CORP,LNG export and gas distribution,0,0,0,,0,unclear,0,0,silent,0,0
+MATX,"Matson, Inc.",Freight shipping,0,0,1,buys,1,hurt,-1,-1,indirect,0,0
+KEX,KIRBY CORP,Freight shipping,0,0,2,buys,2,hurt,-2,-2,indirect,0,0
+TDW,TIDEWATER INC,Freight shipping,0,1,1,sells,2,mixed,0,0,indirect,0,0
+INSW,"International Seaways, Inc.",Freight shipping,1,0,2,sells,3,helped,3,2,named,2,0
+PANL,Pangaea Logistics Solutions Ltd.,Freight shipping,1,0,2,both,3,mixed,0,0,named,2,1
+GNK,GENCO SHIPPING & TRADING LTD,Freight shipping,0,0,2,sells,2,helped,2,2,indirect,2,0
+SMHI,SEACOR Marine Holdings Inc.,Freight shipping,0,2,2,sells,4,mixed,0,0,indirect,1,0
+DOW,DOW INC.,Chemicals and plastics,0,2,2,both,4,mixed,0,-2,indirect,0,0
+LYB,LyondellBasell Industries N.V.,Chemicals and plastics,0,2,2,both,4,mixed,0,-2,indirect,0,0
+LIN,LINDE PLC,Chemicals and plastics,0,1,1,buys,2,hurt,-2,-2,indirect,0,0
+MOS,MOSAIC CO,Fertilizer and crop inputs,0,2,1,both,3,mixed,0,-2,indirect,0,0
+CF,"CF Industries Holdings, Inc.",Fertilizer and crop inputs,0,0,2,sells,2,helped,2,2,indirect,0,1
+SMG,SCOTTS MIRACLE-GRO CO,Fertilizer and crop inputs,0,0,1,buys,1,hurt,-1,-1,indirect,0,0
+DAL,"DELTA AIR LINES, INC.",Airlines,0,0,2,buys,2,hurt,-2,-2,indirect,0,0
+UAL,"United Airlines Holdings, Inc.",Airlines,0,1,2,buys,3,hurt,-3,-3,indirect,0,0
+AAL,American Airlines Group Inc.,Airlines,0,1,2,buys,3,hurt,-3,-3,indirect,0,0
+UPS,UNITED PARCEL SERVICE INC,"Parcel, trucking and logistics",0,1,1,buys,2,hurt,-2,-2,indirect,0,0
+FDX,FEDEX CORP,"Parcel, trucking and logistics",0,1,2,buys,3,hurt,-3,-3,indirect,0,0
+CHRW,"C. H. ROBINSON WORLDWIDE, INC.","Parcel, trucking and logistics",0,1,1,buys,2,hurt,-2,-2,indirect,2,0
+NKE,"NIKE, Inc.",Apparel and footwear,0,1,1,buys,2,hurt,-2,-2,indirect,0,0
+LULU,lululemon athletica inc.,Apparel and footwear,0,1,1,buys,2,hurt,-2,-2,indirect,0,0
+LEVI,LEVI STRAUSS & CO,Apparel and footwear,0,0,1,buys,1,hurt,-1,-1,indirect,0,0
+UNH,UNITEDHEALTH GROUP INC,Control: health insurers,0,0,0,,0,unclear,0,0,silent,0,0
+CI,Cigna Group,Control: health insurers,0,1,0,,1,hurt,-1,-1,indirect,0,0
+ELV,"Elevance Health, Inc.",Control: health insurers,0,0,0,,0,unclear,0,0,silent,0,0

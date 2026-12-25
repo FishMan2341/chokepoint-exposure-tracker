@@ -1,0 +1,83 @@
+ticker,chokepoint,question,points,side,quote
+XOM,Hormuz,footprint,2,,"In Qatar, ExxonMobil participated in 45.7 million tonnes per year of gross liquefied natural gas capacity and 3.4 billion cubic feet per day of flowing gas capacity."
+XOM,Hormuz,price,2,sells,"Any material decline in oil or natural gas prices could have a material adverse effect on the Company's operations, results, financial condition, and proved reserves, especially in the Upstream segment."
+XOM,Hormuz,price,2,buys,"a material increase in oil or natural gas prices could have a material adverse effect on the Company's operations and results, especially in the Energy Products, Chemical Products, and Specialty Products segments."
+CVX,Hormuz,footprint,2,,"the Ras Laffan Petrochemical Project in Ras Laffan, Qatar, for which CPChem holds a 30 percent nonoperated working interest."
+CVX,Hormuz,footprint,1,,Chevron holds a concession to operate the Kingdom of Saudi Arabia's 50 percent interest in the hydrocarbon resources in the onshore and nearshore area of the Partitioned Zone between Saudi Arabia and Kuwait.
+CVX,Hormuz,price,2,sells,"The most significant factor affecting the results of operations for the upstream segment is the price of crude oil, which is determined in global markets outside of the company's control."
+PSX,Hormuz,footprint,2,,"The Ras Laffan Petrochemical facility will include a 4.6 billion pounds per year ethane cracker and two high-density polyethylene units with a total capacity of 3.7 billion pounds per year. CPChem owns a 30% equity share in the joint venture."
+PSX,Hormuz,price,2,sells,"Sales and other operating revenues decreased 8%, primarily due to lower prices for crude oil, refined petroleum products, and NGL"
+PSX,Hormuz,price,2,buys,"The prices for crude oil, other feedstocks and refined products can fluctuate based on global, regional and local market conditions, as well as by type and class of products, which can reduce margins and have a significant impact on our refining, wholesale marketing and retail operations, revenues, operating income and cash flows."
+EOG,Hormuz,footprint,2,,"EOG holds a 100 percent equity interest and operatorship and, in coordination with Abu Dhabi National Oil Company (ADNOC), has commenced drilling operations"
+EOG,Hormuz,price,2,sells,"Crude oil, NGLs and natural gas prices are volatile, and a substantial and extended decline in commodity prices can have a material and adverse effect on us."
+OXY,Hormuz,footprint,2,,"The Company has a 24.5% interest in the upstream operations to develop and produce NGL, natural gas and condensate from Qatar's North Field through mid-2032."
+OXY,Hormuz,footprint,2,,"The Company has a 40% participating interest in the Shah gas field (Al Hosn Gas), in conjunction with ADNOC, the UAE's national oil company, which expires in 2041."
+OXY,Hormuz,price,2,sells,"The Company's financial results are significantly influenced by oil prices, and to a lesser extent, NGL and natural gas prices, and commodity market differentials."
+DVN,Hormuz,price,2,sells,"Our net earnings and operating cash flow are highly dependent upon oil, gas and NGL prices, which can be volatile due to several varying factors."
+DVN,Suez / Red Sea,route,1,,"geopolitical risks, including the conflict between Russia and Ukraine, the Israel-Gaza and Hezbollah conflicts and hostilities in Yemen and the Red Sea"
+SLB,Hormuz,footprint,1,,"International revenue declined 5% year on year due to the lower activity in Saudi Arabia, Mexico and Sub-Saharan Africa"
+SLB,Hormuz,price,2,sells,"Demand for our products and services is substantially dependent on the levels of expenditures by our customers, which can change based on many factors, including fluctuations in oil and gas prices."
+BKR,Hormuz,footprint,2,,16% of our gross customer receivables were from customers in the U.S. and 10% were from customers in the United Arab Emirates.
+BKR,Hormuz,price,1,sells,Volatility of oil and natural gas prices can adversely affect demand for our products and services.
+HAL,Hormuz,footprint,1,,across multiple product service lines in Saudi Arabia and Malaysia. Partially offsetting these decreases were improved activity
+HAL,Hormuz,price,2,sells,Our financial performance is therefore significantly affected by oil and natural gas prices and worldwide rig activity
+ET,Hormuz,price,1,sells,a decrease in the price of natural gas or NGLs could have an adverse effect on our revenues and results of operations.
+EPD,Hormuz,price,1,sells,"A decrease in natural gas and NGL prices can result in lower margins from these contracts, which could have a material adverse effect on our financial position, results of operations and cash flows."
+OKE,Hormuz,price,1,sells,"Our earnings are primarily fee-based in all of our segments; however, we are exposed to some commodity price risk."
+OKE,Hormuz,price,1,sells,"Lower commodity prices could reduce crude oil, natural gas and NGL production, which could decrease the demand for our services."
+LNG,Hormuz,price,1,sells,"Adverse trends or developments affecting any of these factors could result in decreases in the price of LNG and/or natural gas, which could materially and adversely affect our LNG business"
+LNG,Suez / Red Sea,route,1,,"disruptions to maritime transportation routes, such as the security situation in the Gulf of Aden and congestion at the Panama Canal"
+LNG,Panama,route,1,,"disruptions to maritime transportation routes, such as the security situation in the Gulf of Aden and congestion at the Panama Canal"
+VG,Hormuz,price,2,sells,"our profitability relating to such sales, is largely dependent on the strength of international LNG markets, as primarily reflected in the spot price for LNG at the time a contract for sale of such cargos is executed."
+MATX,Hormuz,price,1,buys,"An increase in fuel prices, changes in the Company's ability to collect fuel-related surcharges, and/or the cost or limited availability of required fuels may adversely affect the Company's profits."
+KEX,Hormuz,price,2,buys,The cost of fuel during 2025 was approximately 8% of marine transportation revenue.
+KEX,Hormuz,price,1,sells,Higher natural gas and crude oil prices are generally better for the Company's businesses
+TDW,Hormuz,footprint,1,,"the Middle East segment, which includes Saudi Arabia, United Arab Emirates, India and East Africa"
+TDW,Hormuz,price,1,sells,"Actual or anticipated declines in oil and gas prices have often in the past resulted in lower capital expenditures, project modifications, delays or cancellations by our customers"
+INSW,Hormuz,route,1,,"In April 2019, Iran publicly threatened that it would interrupt the flow of oil through the Straits of Hormuz, the entrance to the Arabian Gulf."
+INSW,Hormuz,price,2,sells,INSW's shipping revenues are significantly affected by prevailing spot rates for voyage charters in the markets in which the Company's vessels operate.
+INSW,Hormuz,price,1,buys,Changes in fuel prices may adversely affect profits.
+INSW,Suez / Red Sea,route,2,,"attacks against merchant vessels in the Red Sea and the Gulf of Aden by Iran-backed Houthi militants in Yemen, could adversely affect the Company's business."
+PANL,Hormuz,route,1,,"political conflicts have also resulted in attacks on vessels, mining of waterways and other efforts to disrupt international shipping particularly in the Arabian Gulf region"
+PANL,Hormuz,price,2,sells,"may lead to significant decreases in charter and freight rates, which may have an adverse effect on our revenues, earnings and profitability"
+PANL,Hormuz,price,2,buys,"Fuel, or bunkers, is typically the largest expense of our operating business and therefore, changes in the price of fuel may adversely affect our profitability."
+PANL,Suez / Red Sea,route,2,,"the continued diversion of vessels from the Suez Canal, may have an adverse impact on our business, financial condition, and operational outcomes."
+PANL,Panama,route,1,,"port and canal congestion, including as the result of restrictions or reductions in the capacity of the Panama and Suez Canals due to environmental or geopolitical factors"
+GNK,Hormuz,price,2,sells,"Our revenues are driven primarily by the number of vessels in our fleet, the number of days during which our vessels operate, the type of fixture our vessels are chartered on (spot market voyage charters or fixed rate time charters), and the amount of daily charterhire or freight rates that our vessels earn"
+GNK,Hormuz,price,1,buys,we may be unable to pass along fuel price increases to our customers.
+GNK,Suez / Red Sea,route,2,,"Currently, we have no ships in the southern Red Sea or Gulf of Aden region."
+SMHI,Hormuz,footprint,2,,"One of our largest customers is SEACOR Marine Arabia, a joint venture that is 45% owned by a subsidiary of SEACOR Marine and through which vessels are in service to Saudi Aramco, the national oil company of Saudi Arabia."
+SMHI,Hormuz,price,2,sells,Demand for offshore support vessels is highly correlated to the price of oil and natural gas as those prices significantly impact the Company's customers' exploration and drilling activity levels.
+SMHI,Suez / Red Sea,route,1,,"the Yemen-based Houthi rebels and other agitators have attacked several ships, including commercial and military vessels, in the Bab al-Mandeb strait, one of the densest shipping lanes in the world."
+DOW,Hormuz,footprint,2,,"a Saudi Arabian company that manufactures chlorine, ethylene, propylene and aromatics for internal consumption and manufactures and sells polyethylene, ethylene oxide and propylene oxide derivative products, and isocyanates; owned 35 percent by the Company."
+DOW,Hormuz,price,2,buys,Purchased feedstock and energy costs account for a substantial portion of the Company's total production costs and operating expenses.
+DOW,Hormuz,price,2,sells,"The Company reported net sales of $40 billion in 2025, down 7 percent from $43 billion in 2024, with decreases across all operating segments and geographic regions, and driven by a decrease in local price of 7 percent."
+LYB,Hormuz,footprint,2,,we acquired a 35% interest in Saudi Arabia-based National Petrochemical Industrial Company from Alujain Corporation for approximately $500 million.
+LYB,Hormuz,price,2,buys,The costs of raw materials and energy represent a substantial portion of our operating expenses.
+LYB,Hormuz,price,2,sells,Lower average sales prices for many of our products resulted in an 8% decrease in revenues
+LIN,Hormuz,footprint,1,,"The company also has equity method investments operating in Asia, Europe, and the Middle East."
+LIN,Hormuz,price,1,buys,"Most of Linde's energy requirements are in the form of electricity, natural gas and diesel fuel for distribution."
+MOS,Hormuz,footprint,2,,"exchange our 25% ownership of the Ma'aden Wa'ad al Shamal Phosphate Company for 111,012,433 shares of Ma'aden. This transaction closed on December 24, 2024, at a value of approximately $1.5 billion"
+MOS,Hormuz,price,1,buys,"Our production costs have increased due to higher prices for raw materials, including purchased nitrogen, sulfur and ammonia"
+MOS,Hormuz,price,1,sells,These impacts were partially offset by the benefit of higher average selling prices which continued the upward trend that began in the second half of 2023
+CF,Hormuz,price,2,sells,"The increase in gross margin was due primarily to a 19% increase in average selling prices to $372 per ton in 2025 from $313 per ton in 2024, which increased gross margin by $1.06 billion"
+CF,Panama,route,1,,"recent low water levels on the U.S. river system and in the Panama Canal have delayed shipping in these locations, resulting in an increase in shipping costs."
+SMG,Hormuz,price,1,buys,"We are subject to market risk as a result of the fluctuating prices of raw materials, including urea and other fertilizer inputs, resins, diesel, gasoline, natural gas, sphagnum peat, bark and grass seed."
+DAL,Hormuz,price,2,buys,"Fuel costs represented 17%, 19% and 21% of our operating expense in 2025, 2024 and 2023, respectively."
+UAL,Hormuz,footprint,1,,"The Company transports people and cargo throughout North America and to destinations in Asia, Europe, Africa, the Pacific, the Middle East and Latin America."
+UAL,Hormuz,price,2,buys,"High and/or volatile fuel prices or significant disruptions in the supply of aircraft fuel could have a material adverse impact on the Company's strategic plans, operating results, financial condition and liquidity."
+AAL,Hormuz,footprint,1,,"we provide international service to Canada, Mexico, the Caribbean, Central and South America, Europe, Qatar, China, Japan, South Korea, India, Australia and New Zealand."
+AAL,Hormuz,price,2,buys,we estimate that a one cent per gallon increase in the price of aircraft fuel would increase our 2026 annual fuel expense by approximately $50 million.
+UPS,Hormuz,footprint,1,,"International Package includes our operations in Europe, the Middle East and Africa (""EMEA""), Canada and Latin America (together ""Americas"") and Asia."
+UPS,Hormuz,price,1,buys,"If we are unable to maintain or increase our fuel surcharges, higher fuel costs could materially adversely impact our operating results."
+FDX,Hormuz,footprint,1,,"Federal Express operates road networks in North America, Europe, the Middle East, Asia, Australia, and South America."
+FDX,Hormuz,price,2,buys,"The following table sets forth Federal Express's costs for jet fuel and its percentage of FedEx Corporation consolidated revenues for the last five fiscal years: Fiscal YearTotal Jet Fuel Costs (in millions)Percentage of Consolidated Revenue 2025$2,832 3.2 %"
+CHRW,Hormuz,footprint,1,,"We lease approximately 180 office locations in 36 countries across North America, Europe, Asia, South America, Oceania, and the Middle East."
+CHRW,Hormuz,price,1,buys,Changing fuel costs and interruptions of fuel supplies may have an impact on our adjusted gross profit margin.
+CHRW,Suez / Red Sea,route,2,,"In 2024, ocean transportation revenues and direct costs were elevated due to global supply chain disruptions, including the Red Sea conflict, which strained capacity and elevated ocean freight rates."
+NKE,Hormuz,footprint,1,,"the headquarters for our Europe, Middle East & Africa geography and management of certain brand functions for our non-U.S. operations."
+NKE,Hormuz,price,1,buys,"The cost of oil is a significant component in manufacturing and transportation costs, so increases in the price of petroleum products can adversely affect our profit margins."
+LULU,Hormuz,footprint,1,,"there were 34 licensed locations, including ten in the United Arab Emirates, eight in Saudi Arabia, seven in Israel, four in Qatar, four in Kuwait, and one in Bahrain."
+LULU,Hormuz,price,1,buys,"Increases in the cost of raw materials, including petroleum or the prices we pay"
+LEVI,Hormuz,price,1,buys,freight costs from those regions that are in turn affected by crude oil prices.
+CI,Hormuz,footprint,1,,"Customers include employers and individuals located in specific geographies (China, Singapore, Hong Kong, Spain and India, along with various countries in the Middle East) where the products and services are purchased."
