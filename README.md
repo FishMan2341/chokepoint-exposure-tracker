@@ -1,5 +1,7 @@
 # Chokepoint Exposure Tracker
 
+**[See it live](https://fishman2341.github.io/chokepoint-exposure-tracker/)**
+
 **Result: null.** Companies with higher scores tended to do better in the first five trading days of the 2026 Hormuz closure
 (rank correlation 0.55, 40 companies), but not by enough to rule out chance (p = 0.079). Ranking companies by their usual link to
 oil prices did as well. See the [results](docs/results.md). The [method](docs/methodology.md) was fixed before any stock
@@ -45,7 +47,7 @@ pytest
 | `tests/` | Tests |
 | `data/` | Data files |
 | `docs/` | Documentation |
-| `site/` | Website |
+| `site/` | Website. `python site/build/build.py` rebuilds its pages and data from `data/processed/` |
 
 ## License
 
