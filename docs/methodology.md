@@ -284,3 +284,18 @@ published. No share price or return was looked at. It changed:
 | What the score measures stated near the top | "Exposure to the strait" claimed more than the evidence shows |
 
 Codebook changes made during coding are listed in the [codebook](codebook.md).
+
+**Before the returns test was run, 24 December 2026.** Prices and SEC filing lists were downloaded and checked for
+gaps, names and dates. The test code was written and tried on simulated data only. This entry was committed before any
+return was calculated from the real prices.
+
+- **No deviation from the plan was needed.** Yahoo has a price for all 40 companies, SPY and USO on every trading day
+  from 20 February 2025 to 20 March 2026. Each ticker still carries the same company's name. No stock split falls in the period.
+- **Day numbers match the plan:** day -250 is 3 March 2025, day -21 is 29 January 2026 and day +4 is 6 March 2026.
+- **Earnings check (11):** two companies filed an 8-K with Item 2.02 in the window, Venture Global and Tidewater, both on 2 March.
+- Details the plan left open, now settled:
+  - Two correlations count as equal if they differ by less than 0.000000000001.
+  - In check 9, gamma takes the score's place in the main test, so its p-value uses the same windows.
+  - Check 8 is 12 separate tests, one per group left out.
+  - P-values of the other checks are not adjusted for the number of checks. With 25 of them, one or two could fall below
+    0.05 by luck.
