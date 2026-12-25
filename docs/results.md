@@ -91,6 +91,14 @@ There is no reliable sign that the score's pattern was already in prices before 
 Shares did move, just not in the order the score predicts. From 30 January to 27 February, 37 of the 40 companies beat what the
 market model expected, by 10 percentage points on average. The "hurt" group gained too (8 points, against 10 for "helped").
 
+That breadth is unusual: no 20-day window inside the comparison year had more than 35 of 40. It was checked for a calculation error
+and is a market rotation instead. Investors were leaving large technology shares, which weigh heavily in the S&P 500, for the kinds of
+company studied here. Over the same days the S&P 500 fund (SPY) lost 1.2% and the technology sector fund (XLK) lost 5.5%, while the
+sector funds for energy (XLE), consumer staples (XLP), industrials (XLI) and materials (XLB) gained 10.7%, 9.6%, 6.8% and 6.8%. None
+of the 40 is a technology company. This does not affect the main test. These days are in neither the event window nor the days used to
+fit normal returns, and a gain shared by every company does not change a rank correlation. This paragraph was added after the
+results, as description.
+
 ## Where the score was right and wrong
 
 This section is description, not a test. Returns are abnormal returns over days 0 to +4.

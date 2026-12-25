@@ -307,3 +307,14 @@ computes the results changed after the first run, and every planned result is in
   the filer that wrote the scored 10-K, and XOM's prices have no gap in the period, so it was kept.
 - Added after seeing the results, and labelled as description there: average returns by direction, the count of companies that
   moved the predicted way, and the list of misses. None of them is a test.
+
+**Review after publication, 24 December 2026.** No score, window or test result changed. The text above this log is still as it was at
+`method-freeze`, so two points in it are corrected here:
+
+- **Transit counts after the first weeks are a minimum, not a measure of traffic.** The limitation above says that counts miss ships with
+  transponders off. The gap became very large. PortWatch averages about 4 ships a day in September 2026, while Kpler's estimate of
+  crude flows through the strait was [back at its pre-war level](https://www.cnbc.com/2026/09/30/iran-war-strait-hormuz-gulf-oil-fuel.html)
+  by the end of that month. So "ongoing" and "8% of expected" describe ships that PortWatch could see, not oil or total traffic. The collapse
+  in the first days of March is confirmed by other trackers, and it is all the returns test relies on.
+- **"A reader then codes them"** means an AI model, as the section on repeatability says.
+- Added to [results.md](results.md): why 37 of 40 companies beat the market model before the event.
